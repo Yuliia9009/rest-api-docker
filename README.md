@@ -44,3 +44,6 @@ curl -X POST -H "Content-Type: application/json" \
 3. `GET /messages` → должен вернуть массив с одним элементом
 4. Проверить `data/messages.json` на хосте (содержимое не пустое)
 5. Перезапустить контейнер и убедиться, что сообщение сохранилось
+
+
+<img width="1439" height="872" alt="Снимок экрана 2025-10-31 в 20 32 18" src="https://github.com/user-attachments/assets/a402917e-41a9-4531-87cf-d612ac94fa13" />
